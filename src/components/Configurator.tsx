@@ -1,3 +1,4 @@
+import { publicAsset } from '@/lib/assets'
 import { motion, useReducedMotion } from 'motion/react'
 import type { CSSProperties } from 'react'
 import { PROFILES, RAL } from '@/data'
@@ -172,7 +173,7 @@ export function Configurator() {
 
         <Reveal className="mt-16 grid items-center gap-10 rounded-3xl border border-white/8 bg-ink-2 p-6 md:mt-24 md:grid-cols-[1.3fr_1fr] md:p-10">
           <div className="overflow-clip rounded-2xl bg-[#cfcfcf]">
-            <img src="/media/construction.webp" alt="Схема конструкции откатных ворот на консольной балке" loading="lazy" className="w-full" />
+            <img src={publicAsset('media/construction.webp')} alt="Схема конструкции откатных ворот на консольной балке" loading="lazy" className="w-full" />
           </div>
           <div>
             <p className="eyebrow mb-4">Конструкция</p>

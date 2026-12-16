@@ -1,3 +1,4 @@
+import { publicAsset } from '@/lib/assets'
 import { Tabs } from '@base-ui/react/tabs'
 import { Check } from 'lucide-react'
 import { DRIVE_FEATURES, GATE_TYPES } from '@/data'
@@ -68,7 +69,7 @@ export function GateTypes() {
         <Reveal className="mt-16 grid gap-8 rounded-3xl bg-ink p-7 text-bone md:mt-24 md:grid-cols-[1fr_1.6fr] md:p-12">
           <div className="relative overflow-clip rounded-2xl">
             <img
-              src="/media/drive.webp"
+              src={publicAsset('media/drive.webp')}
               alt="Откатные ворота с электроприводом на объекте"
               loading="lazy"
               className="size-full min-h-56 object-cover"

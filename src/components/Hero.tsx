@@ -1,3 +1,4 @@
+import { publicAsset } from '@/lib/assets'
 import { animate, motion, useInView, useMotionValue, useReducedMotion } from 'motion/react'
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react'
 import { Marquee } from '@/components/ui/marquee'
@@ -68,7 +69,7 @@ function SlidingGate() {
           className="relative aspect-[4/3] flex-1 overflow-clip bg-ink-3 sm:aspect-[16/11] lg:aspect-[5/4] xl:aspect-[16/12]"
         >
           <img
-            src="/media/kit-garage.webp"
+            src={publicAsset('media/kit-garage.webp')}
             alt="Участок с домом и гаражными воротами в едином стиле — объект ВоротаТМ"
             className="absolute inset-0 size-full object-cover"
             fetchPriority="high"

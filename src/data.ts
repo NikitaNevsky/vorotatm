@@ -1,3 +1,5 @@
+import { publicAsset } from './lib/assets'
+
 // Контент взят с vorotatm.ru без добавления новых обещаний.
 
 export const CONTACTS = {
@@ -66,7 +68,7 @@ export const BENEFITS = [
 ]
 
 export const WORKS = Array.from({ length: 18 }, (_, i) => ({
-  src: `/media/work-${String(i + 1).padStart(2, '0')}.webp`,
+  src: publicAsset(`media/work-${String(i + 1).padStart(2, '0')}.webp`),
   alt: [
     'Откатные ворота',
     'Откатные ворота, фото объекта',
@@ -94,7 +96,7 @@ export const GATE_TYPES = [
     id: 'console',
     name: 'Консольные',
     width: 'до 5,0 м',
-    image: '/media/type-console.webp',
+    image: publicAsset('media/type-console.webp'),
     lead: 'Движение воротной створки осуществляется по паре роликов.',
     points: [
       'Створка превышает ширину проезда на 40–50%',
@@ -107,7 +109,7 @@ export const GATE_TYPES = [
     id: 'rail',
     name: 'Рельсовые',
     width: 'до 8,0 м',
-    image: '/media/type-rail.webp',
+    image: publicAsset('media/type-rail.webp'),
     lead: 'Движение створки проходит по рельсу, который укладывается в проёме на ровной поверхности.',
     points: [
       'Створка превышает величину проезда на 1–2 метра',
@@ -128,13 +130,13 @@ export const DRIVE_FEATURES = [
 ]
 
 export const PROFILES = [
-  { id: 'alu-v', name: 'Алюминиевый', dir: 'вертикаль', src: '/media/profile-alu-v.webp' },
-  { id: 'alu-h', name: 'Алюминиевый', dir: 'горизонталь', src: '/media/profile-alu-h.webp' },
-  { id: 'sandwich-v', name: 'Сэндвич', dir: 'вертикаль', src: '/media/profile-sandwich-v.webp' },
-  { id: 'sandwich-h', name: 'Сэндвич', dir: 'горизонталь', src: '/media/profile-sandwich-h.webp' },
-  { id: 'roll-v', name: 'Роллетный', dir: 'вертикаль', src: '/media/profile-roll-v.webp' },
-  { id: 'roll-h', name: 'Роллетный', dir: 'горизонталь', src: '/media/profile-roll-h.webp' },
-  { id: 'combo', name: 'Комбинированный', dir: 'вертикаль', src: '/media/profile-combo.webp' },
+  { id: 'alu-v', name: 'Алюминиевый', dir: 'вертикаль', src: publicAsset('media/profile-alu-v.webp') },
+  { id: 'alu-h', name: 'Алюминиевый', dir: 'горизонталь', src: publicAsset('media/profile-alu-h.webp') },
+  { id: 'sandwich-v', name: 'Сэндвич', dir: 'вертикаль', src: publicAsset('media/profile-sandwich-v.webp') },
+  { id: 'sandwich-h', name: 'Сэндвич', dir: 'горизонталь', src: publicAsset('media/profile-sandwich-h.webp') },
+  { id: 'roll-v', name: 'Роллетный', dir: 'вертикаль', src: publicAsset('media/profile-roll-v.webp') },
+  { id: 'roll-h', name: 'Роллетный', dir: 'горизонталь', src: publicAsset('media/profile-roll-h.webp') },
+  { id: 'combo', name: 'Комбинированный', dir: 'вертикаль', src: publicAsset('media/profile-combo.webp') },
 ] as const
 
 export const RAL = [
@@ -151,22 +153,22 @@ export const KIT = [
   {
     title: 'Встроенная калитка',
     text: 'Комфортный вход на участок и экономия рабочего ресурса ворот.',
-    src: '/media/kit-wicket-built-in.webp',
+    src: publicAsset('media/kit-wicket-built-in.webp'),
   },
   {
     title: 'Гаражные ворота',
     text: 'Защита гаража от сквозняков и холода — в одном дизайне с остальными конструкциями.',
-    src: '/media/kit-garage.webp',
+    src: publicAsset('media/kit-garage.webp'),
   },
   {
     title: 'Отдельно стоящая калитка',
     text: 'Вход на участок, расположенный на любом расстоянии от ворот.',
-    src: '/media/kit-wicket.webp',
+    src: publicAsset('media/kit-wicket.webp'),
   },
   {
     title: 'Забор',
     text: 'Защита вашего участка от посторонних.',
-    src: '/media/kit-fence.webp',
+    src: publicAsset('media/kit-fence.webp'),
   },
 ]
 
@@ -174,12 +176,12 @@ export const FOUNDATIONS = [
   {
     title: 'На винтовых сваях',
     text: 'Самый подходящий вариант для небольших конструкций шириной от 3 метров и высотой до 3 метров.',
-    src: '/media/foundation-piles.webp',
+    src: publicAsset('media/foundation-piles.webp'),
   },
   {
     title: 'Бетонируемый',
     text: 'Силовая закладная из швеллера и арматуры, которую устанавливают в подготовленный приямок. Бетон марки не ниже М200.',
-    src: '/media/foundation-concrete.webp',
+    src: publicAsset('media/foundation-concrete.webp'),
   },
 ]
 
@@ -187,27 +189,27 @@ export const STEPS = [
   {
     title: 'Подготовка к монтажу',
     text: 'За день до работ бригадир лично связывается с заказчиком, чтобы согласовать детали: время прибытия специалистов и возможность приёма бригады на объекте.',
-    src: '/media/step-project.webp',
+    src: publicAsset('media/step-project.webp'),
   },
   {
     title: 'Транспортировка',
     text: 'В день монтажа команда аккуратно грузит ворота на специализированный транспорт. Особое внимание — сохранности крупногабаритного оборудования при доставке.',
-    src: '/media/step-foundation.webp',
+    src: publicAsset('media/step-foundation.webp'),
   },
   {
     title: 'Монтаж под контролем',
     text: 'Работы выполняются строго по утверждённому регламенту и поэтапному плану, закреплённому в договоре. Компания несёт ответственность за качество на каждом этапе.',
-    src: '/media/step-install.webp',
+    src: publicAsset('media/step-install.webp'),
   },
   {
     title: 'Приёмка и гарантия',
     text: 'Специалисты вместе с заказчиком проверяют все функциональные элементы и подписывают акт приёмки. С этого момента ворота на гарантийном обслуживании.',
-    src: '/media/step-done.webp',
+    src: publicAsset('media/step-done.webp'),
   },
   {
     title: 'Обслуживание',
     text: 'Профилактика, постгарантийный ремонт, оперативный выезд специалистов и консультации по уходу — чтобы ворота служили долго и безотказно.',
-    src: '/media/step-service.webp',
+    src: publicAsset('media/step-service.webp'),
   },
 ]
 
